@@ -1,0 +1,480 @@
+{
+  "version": "2.0",
+  "pack": "tx-2026-12",
+  "region": "TX",
+  "generated_utc": "2026-12-22T01:13:32Z",
+  "bbox": [
+    25.8,
+    -106.7,
+    36.6,
+    -93.4
+  ],
+  "bbox_order": [
+    "south",
+    "west",
+    "north",
+    "east"
+  ],
+  "license_separation": {
+    "public_domain_dir": "public-domain/",
+    "osm_odbl_dir": "osm-odbl/",
+    "sqlite_public_domain": "pack/poi-open.sqlite",
+    "sqlite_osm_odbl": [
+      "pack/base-poi-odbl.sqlite",
+      "pack/poi-odbl.sqlite"
+    ]
+  },
+  "files": [
+    {
+      "path": "public-domain/ntad-truck-parking-tx.csv",
+      "size": 9876,
+      "bytes": 9876,
+      "sha256": "20de9260c6efb60ce55d9a7bad3c787d691efb3db6fbee6e4011f5f403d9f424",
+      "record_count": 66,
+      "license": "US-PD (Public Domain / U.S. Government Work)",
+      "attribution": "USDOT Bureau of Transportation Statistics (BTS) / FHWA National Transportation Atlas Database (NTAD) Truck Stop Parking (public domain).",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Truck_Stop_Parking/FeatureServer/0",
+      "source_data_utc": "2024-06-26T14:28:36Z",
+      "layer_type": "public-domain",
+      "file": "TX--ntad-truck-parking-tx.csv"
+    },
+    {
+      "path": "public-domain/ntad-truck-parking-tx.ndjson",
+      "size": 21783,
+      "bytes": 21783,
+      "sha256": "2e45bb067a202804f652cdb57f70d9f2baa1fbab2d50671f8cd428bec25c399f",
+      "record_count": 66,
+      "license": "US-PD (Public Domain / U.S. Government Work)",
+      "attribution": "USDOT Bureau of Transportation Statistics (BTS) / FHWA National Transportation Atlas Database (NTAD) Truck Stop Parking (public domain).",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Truck_Stop_Parking/FeatureServer/0",
+      "source_data_utc": "2024-06-26T14:28:36Z",
+      "layer_type": "public-domain",
+      "file": "TX--ntad-truck-parking-tx.ndjson"
+    },
+    {
+      "path": "public-domain/txdot-safety-rest-areas-tx.csv",
+      "size": 18529,
+      "bytes": 18529,
+      "sha256": "97b42df65a7696564e813a263666321d0863bca336c4f7f32750099d02c1f1fa",
+      "record_count": 91,
+      "license": "Public Domain / Texas Department of Transportation (TxDOT) Open Data",
+      "attribution": "Texas Department of Transportation (TxDOT) GIS Open Data — Safety Rest Areas.",
+      "source_url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Safety_Rest_Areas/FeatureServer/0",
+      "source_data_utc": "2025-07-28T14:11:10Z",
+      "layer_type": "public-domain",
+      "file": "TX--txdot-safety-rest-areas-tx.csv"
+    },
+    {
+      "path": "public-domain/txdot-safety-rest-areas-tx.ndjson",
+      "size": 34172,
+      "bytes": 34172,
+      "sha256": "c69168ec39906eb947bcdbb8f1adbd3002ba3b8e150d6b72fec8776187523abc",
+      "record_count": 91,
+      "license": "Public Domain / Texas Department of Transportation (TxDOT) Open Data",
+      "attribution": "Texas Department of Transportation (TxDOT) GIS Open Data — Safety Rest Areas.",
+      "source_url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Safety_Rest_Areas/FeatureServer/0",
+      "source_data_utc": "2025-07-28T14:11:10Z",
+      "layer_type": "public-domain",
+      "file": "TX--txdot-safety-rest-areas-tx.ndjson"
+    },
+    {
+      "path": "public-domain/ntad-wim-stations-tx.csv",
+      "size": 2327,
+      "bytes": 2327,
+      "sha256": "f90bf6e94882f5a4f3743926024b87e12eacb3aef920e2ff50f8299bbcbe70df",
+      "record_count": 16,
+      "license": "US-PD (Public Domain / U.S. Government Work)",
+      "attribution": "USDOT Bureau of Transportation Statistics (BTS) / FHWA NTAD Weigh-in-Motion (WIM) Stations (public domain).",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Weigh_in_Motion_Stations/FeatureServer/0",
+      "source_data_utc": "2025-04-30T19:51:10Z",
+      "layer_type": "public-domain",
+      "file": "TX--ntad-wim-stations-tx.csv"
+    },
+    {
+      "path": "public-domain/ntad-wim-stations-tx.ndjson",
+      "size": 4837,
+      "bytes": 4837,
+      "sha256": "869b6f36942dbf6f389521204a499bf5e29b0d93a10dc789cba7dfa3f91a5620",
+      "record_count": 16,
+      "license": "US-PD (Public Domain / U.S. Government Work)",
+      "attribution": "USDOT Bureau of Transportation Statistics (BTS) / FHWA NTAD Weigh-in-Motion (WIM) Stations (public domain).",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Weigh_in_Motion_Stations/FeatureServer/0",
+      "source_data_utc": "2025-04-30T19:51:10Z",
+      "layer_type": "public-domain",
+      "file": "TX--ntad-wim-stations-tx.ndjson"
+    },
+    {
+      "path": "public-domain/nbi-low-clearances-tx.csv",
+      "size": 577798,
+      "bytes": 577798,
+      "sha256": "f33cc79b40654ccec12a94d0531f1ed6e07eb807782d7abbb13a3e9db31c44c3",
+      "record_count": 3464,
+      "license": "US-Gov (Public Domain / FHWA National Bridge Inventory)",
+      "attribution": "FHWA National Bridge Inventory (via USDOT BTS NTAD). FHWA: not for route clearance; obey posted signs.",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
+      "source_data_utc": "2025-08-11T22:25:05Z",
+      "layer_type": "public-domain",
+      "file": "TX--nbi-low-clearances-tx.csv"
+    },
+    {
+      "path": "public-domain/nbi-low-clearances-tx.ndjson",
+      "size": 1228915,
+      "bytes": 1228915,
+      "sha256": "521a579940f0bf46f47beadd0c7f538067cf542bdba30f7b1d1c8379a18be923",
+      "record_count": 3464,
+      "license": "US-Gov (Public Domain / FHWA National Bridge Inventory)",
+      "attribution": "FHWA National Bridge Inventory (via USDOT BTS NTAD). FHWA: not for route clearance; obey posted signs.",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
+      "source_data_utc": "2025-08-11T22:25:05Z",
+      "layer_type": "public-domain",
+      "file": "TX--nbi-low-clearances-tx.ndjson"
+    },
+    {
+      "path": "osm-odbl/osm-rest-areas-tx.csv",
+      "size": 79255,
+      "bytes": 79255,
+      "sha256": "59bacf8a01615314d2530aa99498554d60f81821dd52dfd333e90ffbbc76343f",
+      "record_count": 604,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:03:13Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-rest-areas-tx.csv"
+    },
+    {
+      "path": "osm-odbl/osm-rest-areas-tx.ndjson",
+      "size": 249406,
+      "bytes": 249406,
+      "sha256": "b761effdc0ffdc765aed383bb58bd9796367b42aefcb29d516790f76cbac4ccb",
+      "record_count": 604,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:03:13Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-rest-areas-tx.ndjson"
+    },
+    {
+      "path": "osm-odbl/osm-truck-stops-tx.csv",
+      "size": 70058,
+      "bytes": 70058,
+      "sha256": "cfa18e1dd3967b7a282b32f570d0429deaee587f0d2bee712d0d30570ac309cb",
+      "record_count": 495,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:04:15Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-truck-stops-tx.csv"
+    },
+    {
+      "path": "osm-odbl/osm-truck-stops-tx.ndjson",
+      "size": 196627,
+      "bytes": 196627,
+      "sha256": "f5fd0024c7434f84670a53d1226740380da777043b028948da1d3278c4e8b2a3",
+      "record_count": 495,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:04:15Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-truck-stops-tx.ndjson"
+    },
+    {
+      "path": "osm-odbl/osm-weigh-stations-tx.csv",
+      "size": 38354,
+      "bytes": 38354,
+      "sha256": "c9f777f438b0c432759a2216ed3c6441777d943f1d5144ec1e19edbfe737c6dd",
+      "record_count": 336,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:07:17Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-weigh-stations-tx.csv"
+    },
+    {
+      "path": "osm-odbl/osm-weigh-stations-tx.ndjson",
+      "size": 83975,
+      "bytes": 83975,
+      "sha256": "dfafc37299264a6f87d7abb4432c9b6969a6776b19508290e690168756c86b6f",
+      "record_count": 336,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:07:17Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-weigh-stations-tx.ndjson"
+    },
+    {
+      "path": "osm-odbl/osm-ev-chargers-tx.csv",
+      "size": 175100,
+      "bytes": 175100,
+      "sha256": "f8499b8b70287e9de7b01704d7d994ee9b1cb9d781beec45e4b85244f50b697b",
+      "record_count": 1254,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:07:17Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-ev-chargers-tx.csv"
+    },
+    {
+      "path": "osm-odbl/osm-ev-chargers-tx.ndjson",
+      "size": 424256,
+      "bytes": 424256,
+      "sha256": "a6afe517623a61b098bcb8ecf7bb74069e2b0c4142212c042262ed9ace902cee",
+      "record_count": 1254,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:07:17Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--osm-ev-chargers-tx.ndjson"
+    },
+    {
+      "path": "pack/base-poi-odbl.sqlite",
+      "size": 102400,
+      "bytes": 102400,
+      "sha256": "a5c37c718aba071bc3bade8154df5553ded560331dca8e59d878b72b9a581fb9",
+      "record_count": 219,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:03:13Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--base-poi-odbl.sqlite"
+    },
+    {
+      "path": "pack/poi-odbl.sqlite",
+      "size": 724992,
+      "bytes": 724992,
+      "sha256": "a725f8e23bb7c76d1ef97bf229b9293c9ba12cbafe1b60361c0cd321caae25eb",
+      "record_count": 2470,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:07:17Z",
+      "layer_type": "osm-odbl",
+      "file": "TX--poi-odbl.sqlite"
+    },
+    {
+      "path": "pack/poi-open.sqlite",
+      "size": 1753088,
+      "bytes": 1753088,
+      "sha256": "c45aedbfb8fae586e42a1307c64d430f9c83b92a4b575ee0cc320205e5f79a09",
+      "record_count": 3637,
+      "license": "US-PD / US-Gov / TxDOT Open Data",
+      "attribution": "USDOT BTS/FHWA NTAD (Truck Stop Parking, WIM, NBI) & TxDOT GIS Open Data (Safety Rest Areas). FHWA: not for route clearance; obey posted signs.",
+      "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
+      "source_data_utc": "2025-08-11T22:25:05Z",
+      "layer_type": "public-domain",
+      "file": "TX--poi-open.sqlite"
+    },
+    {
+      "path": "pack/base-poi-odbl.pmtiles",
+      "file": "TX--base-poi-odbl.pmtiles",
+      "record_count": 219,
+      "layers": [
+        "rest_stop"
+      ],
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "source_data_utc": "2026-12-22T01:03:13Z",
+      "layer_type": "osm-odbl",
+      "size": 299752,
+      "bytes": 299752,
+      "sha256": "72e9fed9d69b4af67212c8680dd9d8d16d0c10262a9ca1e86016c5e70409da80"
+    },
+    {
+      "path": "pack/freight-odbl.pmtiles",
+      "file": "TX--freight-odbl.pmtiles",
+      "record_count": 212765,
+      "layers": [
+        "poi",
+        "restrictions"
+      ],
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Map/POI/restriction data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+      "source_url": "https://download.geofabrik.de/north-america/us/texas-261221.osm.pbf",
+      "source_data_utc": "2026-12-21T21:22:51Z",
+      "layer_type": "osm-odbl",
+      "size": 69992353,
+      "bytes": 69992353,
+      "sha256": "81ae7cc1e1ddf6e29b293cfdc9045a4ec3ccb3f0f44d0052dc38fd2d3fb05a87"
+    },
+    {
+      "path": "pack/freight-open.pmtiles",
+      "file": "TX--freight-open.pmtiles",
+      "record_count": 3637,
+      "layers": [
+        "low_clearance_nbi",
+        "truck_parking_ntad",
+        "rest_area_txdot",
+        "wim_ntad"
+      ],
+      "license": "Public Domain (US Government / FHWA / USDOT BTS / TxDOT Open Data)",
+      "attribution": "Public-domain data from USDOT BTS NTAD (Truck Stop Parking & WIM), FHWA National Bridge Inventory (2025), and Texas Department of Transportation (TxDOT) Open Data. FHWA: NBI not for route clearance.",
+      "source_url": "https://www.fhwa.dot.gov/bridge/nbi.cfm",
+      "source_data_utc": "2025-08-11T22:25:05Z",
+      "layer_type": "public-domain",
+      "size": 2840283,
+      "bytes": 2840283,
+      "sha256": "7c01875dce3ea100ea0000f00b121467e7305c119a527d1126c3d4fce8ec785e"
+    }
+  ],
+  "freightpack_compat_files": {
+    "base-poi-odbl.sqlite": {
+      "bytes": 102400,
+      "size": 102400,
+      "sha256": "a5c37c718aba071bc3bade8154df5553ded560331dca8e59d878b72b9a581fb9",
+      "file": "TX--base-poi-odbl.sqlite",
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "layer_type": "osm-odbl",
+      "source_data_utc": "2026-12-22T01:03:13Z"
+    },
+    "base-poi-odbl.pmtiles": {
+      "bytes": 299752,
+      "size": 299752,
+      "sha256": "72e9fed9d69b4af67212c8680dd9d8d16d0c10262a9ca1e86016c5e70409da80",
+      "file": "TX--base-poi-odbl.pmtiles",
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "layer_type": "osm-odbl",
+      "source_data_utc": "2026-12-22T01:03:13Z"
+    },
+    "poi-odbl.sqlite": {
+      "bytes": 724992,
+      "size": 724992,
+      "sha256": "a725f8e23bb7c76d1ef97bf229b9293c9ba12cbafe1b60361c0cd321caae25eb",
+      "file": "TX--poi-odbl.sqlite",
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "layer_type": "osm-odbl",
+      "source_data_utc": "2026-12-22T01:07:17Z"
+    },
+    "freight-odbl.pmtiles": {
+      "bytes": 69992353,
+      "size": 69992353,
+      "sha256": "81ae7cc1e1ddf6e29b293cfdc9045a4ec3ccb3f0f44d0052dc38fd2d3fb05a87",
+      "file": "TX--freight-odbl.pmtiles",
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "layer_type": "osm-odbl",
+      "source_data_utc": "2026-12-21T21:22:51Z"
+    },
+    "poi-open.sqlite": {
+      "bytes": 1753088,
+      "size": 1753088,
+      "sha256": "c45aedbfb8fae586e42a1307c64d430f9c83b92a4b575ee0cc320205e5f79a09",
+      "file": "TX--poi-open.sqlite",
+      "license": "US-PD / US-Gov / TxDOT Open Data",
+      "layer_type": "public-domain",
+      "source_data_utc": "2025-08-11T22:25:05Z"
+    },
+    "freight-open.pmtiles": {
+      "bytes": 2840283,
+      "size": 2840283,
+      "sha256": "7c01875dce3ea100ea0000f00b121467e7305c119a527d1126c3d4fce8ec785e",
+      "file": "TX--freight-open.pmtiles",
+      "license": "Public Domain (US Government / FHWA / USDOT BTS / TxDOT Open Data)",
+      "layer_type": "public-domain",
+      "source_data_utc": "2025-08-11T22:25:05Z"
+    }
+  },
+  "base_urls": [
+    "https://github.com/skiiwa67-collab/btk-map-packs/releases/download/tx-2026-12/"
+  ],
+  "base_url": "https://github.com/skiiwa67-collab/btk-map-packs/releases/download/tx-2026-12/",
+  "updated_utc": "2026-12-22T13:50:00Z",
+  "regional_assets": [
+    {
+      "path": "routing/tiles.tar",
+      "file": "TX--tiles.tar",
+      "role": "valhalla_truck_routing_graph",
+      "engine": "valhalla-3.9.1",
+      "tiles_count": 1303,
+      "levels": {
+        "L0": 11,
+        "L1": 95,
+        "L2": 1197
+      },
+      "use_rest_area": true,
+      "use_admin_db": true,
+      "timezones_built": false,
+      "license": "ODbL-1.0 (Open Database License 1.0)",
+      "attribution": "Routing graph derived from OpenStreetMap data © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Built with Valhalla (MIT).",
+      "source_url": "https://download.geofabrik.de/north-america/us/texas-261221.osm.pbf",
+      "source_data_utc": "2026-12-21T21:22:51Z",
+      "layer_type": "osm-odbl",
+      "size": 1680261120,
+      "bytes": 1680261120,
+      "sha256": "c7d523aa54cc06f1a30ea2a5f0397751cbf3be96b4cdf72c73afde0e16d555ec"
+    },
+    {
+      "path": "maps/tx-z14.pmtiles",
+      "file": "TX--tx-z14.pmtiles",
+      "role": "state_basemap_z14",
+      "basemap_version": "4.15.2",
+      "bbox": [
+        -106.65,
+        25.83,
+        -93.5,
+        36.51
+      ],
+      "minzoom": 0,
+      "maxzoom": 14,
+      "license": "ODbL-1.0 (Open Database License 1.0) + Natural Earth Public Domain",
+      "attribution": "Map data © OpenStreetMap contributors (ODbL 1.0) and Natural Earth; Protomaps Basemap 4.15.2.",
+      "source_url": "https://build.protomaps.com/20261222.pmtiles",
+      "source_data_utc": "2026-12-22T04:00:00Z",
+      "layer_type": "osm-odbl",
+      "size": 664694334,
+      "bytes": 664694334,
+      "sha256": "540e2d2dab7616137e165e016c8ac01ca1448426469dbc69337f2c345bf264c4"
+    },
+    {
+      "path": "maps/dfw-z14.pmtiles",
+      "file": "TX--dfw-z14.pmtiles",
+      "role": "metro_basemap_z14",
+      "basemap_version": "4.15.2",
+      "bbox": [
+        -97.84,
+        31.97,
+        -96.24,
+        33.26
+      ],
+      "minzoom": 0,
+      "maxzoom": 14,
+      "license": "ODbL-1.0 (Open Database License 1.0) + Natural Earth Public Domain",
+      "attribution": "Map data © OpenStreetMap contributors (ODbL 1.0) and Natural Earth; Protomaps Basemap 4.15.2.",
+      "source_url": "https://build.protomaps.com/20261222.pmtiles",
+      "source_data_utc": "2026-12-22T04:00:00Z",
+      "layer_type": "osm-odbl",
+      "size": 75432745,
+      "bytes": 75432745,
+      "sha256": "a3a729f3f093a1de1537d56201a61911e2fc2935cc264117c5903d23290bdd7a"
+    },
+    {
+      "path": "maps/dfw-base-z10.pmtiles",
+      "file": "TX--dfw-base-z10.pmtiles",
+      "role": "bundled_starter_basemap_z10",
+      "basemap_version": "4.15.2",
+      "bbox": [
+        -97.84,
+        31.97,
+        -96.24,
+        33.26
+      ],
+      "minzoom": 0,
+      "maxzoom": 10,
+      "license": "ODbL-1.0 (Open Database License 1.0) + Natural Earth Public Domain",
+      "attribution": "Map data © OpenStreetMap contributors (ODbL 1.0) and Natural Earth; Protomaps Basemap 4.15.2.",
+      "source_url": "https://build.protomaps.com/20261222.pmtiles",
+      "source_data_utc": "2026-12-22T04:00:00Z",
+      "layer_type": "osm-odbl",
+      "size": 2434516,
+      "bytes": 2434516,
+      "sha256": "bd810348bac6240d7dfb0a98978bc1d797fbe0269ccc9bdea99309bf0a81cc75"
+    }
+  ]
+}

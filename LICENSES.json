@@ -1,0 +1,75 @@
+{
+  "pack": "tx-2026-12",
+  "generated_utc": "2026-12-22T01:13:32Z",
+  "separation_policy": "ODbL-1.0 datasets and Public-Domain/Gov datasets are stored in separate directories and separate SQLite databases. No OSM data is written into public-domain files.",
+  "sources": {
+    "public-domain": {
+      "ntad_truck_parking_tx": {
+        "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Truck_Stop_Parking/FeatureServer/0",
+        "source_data_utc": "2024-06-26T14:28:36Z",
+        "license": "US-PD (Public Domain / U.S. Government Work)",
+        "attribution": "USDOT Bureau of Transportation Statistics (BTS) / FHWA National Transportation Atlas Database (NTAD) Truck Stop Parking (public domain).",
+        "layer_type": "public-domain",
+        "record_count": 66
+      },
+      "txdot_safety_rest_areas_tx": {
+        "source_url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Safety_Rest_Areas/FeatureServer/0",
+        "source_data_utc": "2025-07-28T14:11:10Z",
+        "license": "Public Domain / Texas Department of Transportation (TxDOT) Open Data",
+        "attribution": "Texas Department of Transportation (TxDOT) GIS Open Data \u2014 Safety Rest Areas.",
+        "layer_type": "public-domain",
+        "record_count": 91
+      },
+      "ntad_wim_stations_tx": {
+        "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Weigh_in_Motion_Stations/FeatureServer/0",
+        "source_data_utc": "2025-04-30T19:51:10Z",
+        "license": "US-PD (Public Domain / U.S. Government Work)",
+        "attribution": "USDOT Bureau of Transportation Statistics (BTS) / FHWA NTAD Weigh-in-Motion (WIM) Stations (public domain).",
+        "layer_type": "public-domain",
+        "record_count": 16
+      },
+      "nbi_low_clearances_tx": {
+        "source_url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Bridge_Inventory/FeatureServer/0",
+        "source_data_utc": "2025-08-11T22:25:05Z",
+        "license": "US-Gov (Public Domain / FHWA National Bridge Inventory)",
+        "attribution": "FHWA National Bridge Inventory (via USDOT BTS NTAD). FHWA: not for route clearance; obey posted signs.",
+        "layer_type": "public-domain",
+        "record_count": 3464
+      }
+    },
+    "osm-odbl": {
+      "osm_rest_areas_tx": {
+        "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "source_data_utc": "2026-12-22T01:03:13Z",
+        "license": "ODbL-1.0 (Open Database License 1.0)",
+        "attribution": "Map/POI data \u00a9 OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+        "layer_type": "osm-odbl",
+        "record_count": 604
+      },
+      "osm_truck_stops_tx": {
+        "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "source_data_utc": "2026-12-22T01:04:15Z",
+        "license": "ODbL-1.0 (Open Database License 1.0)",
+        "attribution": "Map/POI data \u00a9 OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+        "layer_type": "osm-odbl",
+        "record_count": 495
+      },
+      "osm_weigh_stations_tx": {
+        "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "source_data_utc": "2026-12-22T01:07:17Z",
+        "license": "ODbL-1.0 (Open Database License 1.0)",
+        "attribution": "Map/POI data \u00a9 OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+        "layer_type": "osm-odbl",
+        "record_count": 336
+      },
+      "osm_ev_chargers_tx": {
+        "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+        "source_data_utc": "2026-12-22T01:07:17Z",
+        "license": "ODbL-1.0 (Open Database License 1.0)",
+        "attribution": "Map/POI data \u00a9 OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).",
+        "layer_type": "osm-odbl",
+        "record_count": 1254
+      }
+    }
+  }
+}

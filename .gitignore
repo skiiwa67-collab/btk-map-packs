@@ -1,0 +1,4 @@
+*.sqlite
+*.pmtiles
+*.tar
+*.pbf
