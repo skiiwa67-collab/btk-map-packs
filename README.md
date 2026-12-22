@@ -59,10 +59,13 @@ Sources:
 | `manifest.json` | see release | Manifest for this release | metadata |
 | `SHA256SUMS.txt` | see release | SHA-256 checksums of the assets above and `manifest.json` | metadata |
 
-Note: the `files` list in `manifest.json` also records the CSV/NDJSON source
-extracts used to build the pack (entries whose `path` starts with
-`public-domain/` or `osm-odbl/`). Those source extracts are not attached to this
-release; the downloadable pack files are the 10 assets in the table above.
+Every downloadable entry in `manifest.json` (`files`, `freightpack_compat_files` and
+`regional_assets`) is a live downloadable asset on this release: the 10 assets in the
+table above.
+
+The 16 raw CSV/NDJSON source extracts used to build the pack are recorded only as
+metadata in the top-level `source_extracts` array. They are not attached to this
+release and cannot be downloaded.
 
 ## Licenses and attribution
 
